@@ -1,0 +1,13 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+ viewBox="0 0 512 512">
+ <rect width="512" height="512" rx="90" fill="#202124"/>
+ <rect x="65" y="65" width="382" height="382"
+ rx="20" fill="none" stroke="#83cbb7" stroke-width="5"/>
+ <text x="256" y="230" text-anchor="middle"
+ font-family="serif" font-size="94" fill="#dedede">KOKAI</text>
+ <path d="M100 256H412" stroke="#83cbb7" stroke-width="5"/>
+ <text x="256" y="350" text-anchor="middle"
+ font-family="sans-serif" font-size="80"
+ letter-spacing="12" fill="#83cbb7">POS</text>
+</svg>
